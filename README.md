@@ -2,7 +2,7 @@
 
 **Version:** 1.2.1  
 **Requires:** WordPress 6.0+ / WooCommerce 7.0+  
-**License:** GPL-2.0-or-later  
+**License:** MIT
 **Author:** Matthew Blum
 
 ---
